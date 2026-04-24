@@ -1,0 +1,7 @@
+id = "deep-blue-theme"
+name = "Deep Blue"
+version = "0.1.0"
+schema_version = 1
+authors = ["Lorenzo Adreani"]
+description = "A clean minimal dark blue theme for Zed. Deep Blue delivers a consistent UI, smooth contrast and a distraction-free coding experience. Includes Flat and Night variants."
+repository = "https://github.com/kinqert/deep-blue-theme-zed"

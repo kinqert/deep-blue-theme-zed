@@ -1,0 +1,184 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Deep Blue Night",
+  "author": "Lorenzo Adreani",
+  "themes": [
+    {
+      "name": "Deep Blue Night",
+      "appearance": "dark",
+      "style": {
+        "background.appearance": "opaque",
+        "background": "#0b1117",
+        "surface.background": "#101820",
+        "elevated_surface.background": "#0b1117",
+        "panel.background": "#101820",
+        "editor.background": "#0b1117",
+        "editor.foreground": "#c2ccd6",
+        "editor.gutter.background": "#0b1117",
+        "editor.line_number": "#58616c",
+        "editor.active_line_number": "#7a838f",
+        "editor.active_line.background": "#0f151c",
+        "editor.highlighted_line.background": "#0f151c",
+        "editor.invisible": "#1c2732",
+        "editor.indent_guide": "#101820",
+        "editor.indent_guide_active": "#3a5166",
+        "editor.wrap_guide": "#161f28",
+        "editor.active_wrap_guide": "#254a6b",
+        "editor.document_highlight.read_background": "#2a3d4d22",
+        "editor.document_highlight.write_background": "#2a3d4d33",
+        "editor.document_highlight.bracket_background": "#2a3d4d33",
+        "border": "#161f28",
+        "border.variant": "#161f28",
+        "border.focused": "#254a6b",
+        "border.selected": "#254a6b",
+        "border.transparent": "#00000000",
+        "border.disabled": "#00000000",
+        "text": "#c2ccd6",
+        "text.muted": "#7a838f",
+        "text.disabled": "#7a838f",
+        "text.placeholder": "#7a838f",
+        "text.accent": "#254a6b",
+        "icon": "#7a838f",
+        "icon.muted": "#7a838f",
+        "icon.disabled": "#7a838f",
+        "icon.accent": "#254a6b",
+        "icon.placeholder": "#7a838f",
+        "element.background": "#141f29",
+        "element.hover": "#1a2834",
+        "element.active": "#16212b",
+        "element.selected": "#1e3a52",
+        "element.disabled": "#101820",
+        "ghost_element.background": "#00000000",
+        "ghost_element.hover": "#121c25",
+        "ghost_element.active": "#16212b",
+        "ghost_element.selected": "#1e3a52",
+        "ghost_element.disabled": "#00000000",
+        "tab_bar.background": "#101820",
+        "tab.active_background": "#0b1117",
+        "tab.inactive_background": "#0b1117",
+        "toolbar.background": "#101820",
+        "title_bar.background": "#101820",
+        "title_bar.inactive_background": "#101820",
+        "status_bar.background": "#101820",
+        "scrollbar.thumb.background": "#32445566",
+        "scrollbar.thumb.hover_background": "#3c526688",
+        "scrollbar.thumb.border": "#00000000",
+        "scrollbar.track.background": "#0b1117",
+        "scrollbar.track.border": "#00000000",
+        "search.match_background": "#1f3f5a88",
+        "link_text.hover": "#7aa2d1",
+        "error": "#da4453",
+        "error.background": "#2a1418",
+        "error.border": "#da4453",
+        "warning": "#f67400",
+        "warning.background": "#3a2505",
+        "warning.border": "#f67400",
+        "info": "#254a6b",
+        "info.background": "#162331",
+        "info.border": "#254a6b",
+        "success": "#27ae60",
+        "success.background": "#17342244",
+        "success.border": "#27ae60",
+        "created": "#27ae60",
+        "modified": "#5d88ca",
+        "deleted": "#da4453",
+        "ignored": "#7a838f",
+        "conflict": "#f67400",
+        "hint": "#7a838f",
+        "predictive": "#7a838f",
+        "unreachable": "#7a838f",
+        "renamed": "#254a6b",
+        "terminal.background": "#0b1117",
+        "terminal.foreground": "#c2ccd6",
+        "terminal.ansi.background": "#0b1117",
+        "terminal.ansi.black": "#10151a",
+        "terminal.ansi.red": "#da4453",
+        "terminal.ansi.green": "#27ae60",
+        "terminal.ansi.yellow": "#f67400",
+        "terminal.ansi.blue": "#5d88ca",
+        "terminal.ansi.magenta": "#93a7c7",
+        "terminal.ansi.cyan": "#7dcfff",
+        "terminal.ansi.white": "#c2ccd6",
+        "terminal.ansi.bright_black": "#666a73",
+        "terminal.ansi.bright_red": "#f06a79",
+        "terminal.ansi.bright_green": "#45c27b",
+        "terminal.ansi.bright_yellow": "#ff922b",
+        "terminal.ansi.bright_blue": "#7aa2d1",
+        "terminal.ansi.bright_magenta": "#b2c0dd",
+        "terminal.ansi.bright_cyan": "#a2e7ff",
+        "terminal.ansi.bright_white": "#edf2f7",
+        "syntax": {
+          "comment": {
+            "color": "#68727e"
+          },
+          "string": {
+            "color": "#8fcb6c"
+          },
+          "number": {
+            "color": "#de7c2c"
+          },
+          "constant": {
+            "color": "#de7c2c"
+          },
+          "keyword": {
+            "color": "#4f79b7"
+          },
+          "function": {
+            "color": "#62b4d8"
+          },
+          "method": {
+            "color": "#62b4d8"
+          },
+          "type": {
+            "color": "#9db2c8"
+          },
+          "constructor": {
+            "color": "#9db2c8"
+          },
+          "property": {
+            "color": "#d1d8e0"
+          },
+          "variable": {
+            "color": "#d1d8e0"
+          },
+          "parameter": {
+            "color": "#bcc7d2"
+          },
+          "operator": {
+            "color": "#8fa0b3"
+          },
+          "punctuation": {
+            "color": "#8fa0b3"
+          },
+          "tag": {
+            "color": "#4f79b7"
+          },
+          "attribute": {
+            "color": "#62b4d8"
+          },
+          "emphasis": {
+            "color": "#8fa9c2",
+            "font_style": "italic"
+          },
+          "strong": {
+            "color": "#8fa9c2",
+            "font_weight": 700
+          },
+          "link_text": {
+            "color": "#254a6b"
+          },
+          "link_uri": {
+            "color": "#7aa2d1"
+          },
+          "heading": {
+            "color": "#8fa9c2",
+            "font_weight": 700
+          },
+          "invalid": {
+            "color": "#da4453"
+          }
+        }
+      }
+    }
+  ]
+}
